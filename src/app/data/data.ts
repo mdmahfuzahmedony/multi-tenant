@@ -1,4 +1,4 @@
-import { AnalysisType } from "../../../types";
+import { AnalysisType, AnalysisType } from "../../../types";
 import {
   Brain,
   MessageCircle,
@@ -45,7 +45,7 @@ export const allowedTypes = [
   "text/markdown",
 ];
 
-export const analysisTypes: {
+export const AnalysisTypes: {
   value: AnalysisType; 
   label: string;
   description: string;
@@ -59,6 +59,7 @@ export const analysisTypes: {
   },
   {
     value: "qa", 
+    label:"sfdfsdf",
     description: "Generate questions and answers from document",
     icon: MessageCircle,
   },

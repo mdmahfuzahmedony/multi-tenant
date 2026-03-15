@@ -1,3 +1,3 @@
 export type AnalysisType = [
-  "summery" | "qa" | "sentiment" | "entities" | "extract",
+  "value"|"summery" | "qa" | "sentiment" | "entities" | "extract",
 ];

@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { feature, featurs, step } from "./data/data";
+import { feature, step } from "./data/data";
 import { CheckCircle, LogIn } from "lucide-react";
 import {
   Card,
